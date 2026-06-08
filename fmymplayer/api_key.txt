@@ -1,0 +1,8 @@
+# FMYMPlayer API Key Configuration
+# このファイルに各サービスの API キーを記入してください。
+# このファイルは Git にコミットしないでください。
+
+# Flat.io API Key ^(https://flat.io/developers^)
+FLAT_API_KEY=fb5722ff27f803f4c2949977914b4c5e628afef205f3dfbda7cc2eb0de43bd6ea3708eb67b505c9e4fb23b63377405076e5257356a59482ae1742a44084cd98a
+# Genius Lyrics API Key ^(https://genius.com/api-clients^)
+GENIUS_API_KEY=oGYJgWv_Pu8uPPINoPIblHkyN0XdPIh9dFaV-yhY8o1jbELt1T-47wNGwtjmeTTr8hTUrnULycLYNY21vTUVgw
